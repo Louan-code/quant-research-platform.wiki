@@ -1,0 +1,1 @@
+Set up a professional Python development environment for quantitative finance projects: Python 3.13, VS Code with Jupyter, Git, and a public GitHub repository with proper virtual environment, dependency management, and .gitignore. Configured a dedicated GitHub account for professional projects, separate from coursework.
